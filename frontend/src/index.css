@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 222 47% 7%;
+  --surface: 222 40% 11%;
+  --foreground: 210 40% 98%;
+  --muted-foreground: 215 20% 65%;
+  --border: 217 33% 20%;
+  --primary: 217 91% 60%;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.card {
+  @apply bg-surface border border-border rounded-xl p-5;
+}
+
+.btn-primary {
+  @apply bg-primary text-white px-4 py-2 rounded-lg text-sm font-medium hover:opacity-90 transition;
+}
+
+.btn-secondary {
+  @apply bg-surface border border-border px-4 py-2 rounded-lg text-sm font-medium hover:bg-white/5 transition;
+}
+
+.input {
+  @apply bg-background border border-border rounded-lg px-3 py-2 text-sm w-full outline-none focus:border-primary;
+}
+
+.label {
+  @apply text-xs uppercase tracking-wide text-muted mb-1 block;
+}
